@@ -72,10 +72,10 @@ npm run dev
 ## 🎯 Objectif
 
 Ce projet permet de :
+*comprendre le fonctionnement d'un simple reseau de neuronnes
 
-* Comprendre la communication entre frontend et backend
 * Expérimenter la génération de contenu (texte + images)
-* Construire une application complète
+
 
 ---
 
@@ -90,4 +90,4 @@ Ce projet permet de :
 
 ## 👨‍💻 Auteur
 
-Projet réalisé par toi 🚀
+Projet réalisé par moi
